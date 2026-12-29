@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09121f">
+  <meta name="description" content="Download the Windows playtest of Horizon's Reach. Grab the latest build, check the patch notes and join friends in the arena.">
+  <title>Horizon’s Reach — Windows playtest</title>
+  <style>
+    :root {color-scheme:dark;--bg:#09121f;--ink:#f2f8ff;--muted:#acbed1;--line:#25374a;--ice:#60effb;--sun:#ffad6d}
+    * {box-sizing:border-box}
+    body {margin:0;background:var(--bg);color:var(--ink);font:16px/1.58 "Segoe UI",system-ui,sans-serif}
+    a {color:var(--ice);text-decoration:none}
+    a:hover {text-decoration:underline;text-underline-offset:.24em}
+    a:focus-visible {outline:3px solid var(--sun);outline-offset:5px}
+    h1,h2,h3,p,ul {margin:0}
+    .wrap {width:min(1120px,89%);margin:auto}
+    .row {display:flex;align-items:center;gap:1.5rem}
+    header,footer {font-size:.9rem}
+    header .row,footer .row,.heading,.release {justify-content:space-between}
+    header .wrap {min-height:72px}
+    .brand,.eyebrow,time,.meta,footer span {font:700 .82rem/1.4 Consolas,"Liberation Mono",monospace;letter-spacing:.13em;text-transform:uppercase}
+    .brand {display:flex;align-items:center;gap:.7rem;color:var(--ink);letter-spacing:.21em}
+    nav a,footer a {color:var(--muted);font-weight:600}
+    .hero {position:relative;isolation:isolate;background:#101f36;overflow:hidden}
+    .art {position:absolute;right:max(calc(50% - 780px),0px);top:0;height:100%;z-index:-2}
+    .hero::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b1729 6%,#0b1729ed 25%,#0b172900 66%),linear-gradient(transparent 82%,var(--bg)),linear-gradient(270deg,#0b1729 0,transparent max(0px,50% - 650px))}
+    .hero .wrap {padding-block:64px 72px}
+    .eyebrow {display:flex;align-items:center;gap:.7rem;color:var(--sun)}
+    .eyebrow::before {content:"";width:2rem;height:2px;background:currentColor}
+    h1 {font-family:"Arial Black","Segoe UI",system-ui,sans-serif;font-weight:950;font-style:italic;font-size:clamp(4rem,7.2vw,6.7rem);letter-spacing:-.056em;line-height:.88;text-transform:uppercase;margin:20px 0 18px;text-shadow:0 4px 24px #08152355}
+    .tagline {color:#d4e4f8;font-size:1.08rem;font-weight:500}
+    #download {display:inline-flex;align-items:center;gap:1rem;background:var(--ice);color:#071724;font-weight:750;font-size:1.06rem;padding:15px 25px;margin:26px 0 12px;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%)}
+    #download:hover,#download:focus-visible {background:white;text-decoration:none}
+    .meta {color:var(--muted);letter-spacing:.06em;font-size:.8rem}
+    .row.heading {flex-wrap:wrap;gap:8px}
+    h2 {font-size:1.75rem;line-height:1.2;letter-spacing:-.035em}
+    .heading a {font-size:.95rem}
+    .content {display:grid;grid-template-columns:1.65fr 1fr;gap:clamp(48px,7vw,115px);padding-block:52px 70px}
+    article {margin-top:24px;padding:20px 0 6px;border-top:1px solid var(--line)}
+    h3 {font-size:1.17rem}
+    time {color:var(--muted);letter-spacing:.04em;font-weight:500}
+    ul {padding-left:1.18rem;margin-top:12px}
+    li {color:#c4d3e5;margin-bottom:8px;padding-left:.28rem}
+    li::marker {color:var(--ice)}
+    ol {list-style:none;margin:24px 0 0;padding:0;counter-reset:step}
+    ol li {position:relative;padding:0 0 0 2.65rem;counter-increment:step;margin-bottom:18px}
+    ol li::before {content:counter(step,decimal-leading-zero);position:absolute;left:0;top:2px;font:700 1rem Consolas,monospace;color:var(--sun)}
+    strong {color:var(--ink)}
+    footer {border-top:1px solid var(--line);color:var(--muted)}
+    footer .wrap {min-height:80px}
+    #status {color:var(--sun);margin-top:18px}
+    #status:empty {display:none}
+    @media(max-width:960px){
+      .hero .wrap {padding-block:52px}
+      .art {right:-11%}
+      .content {grid-template-columns:1.3fr 1fr;gap:36px}
+    }
+    @media(max-width:740px){
+      .content {grid-template-columns:1fr;padding-block:36px 26px}
+      header .wrap {min-height:62px}
+      .row {gap:1rem}
+      .brand {gap:.4rem;font-size:.75rem}
+      .art {height:75%;right:-16%}
+      .hero::before {background:linear-gradient(90deg,#0b1729e0,transparent 85%),linear-gradient(transparent 20%,#0b172969 43%,#0b1729 74%,var(--bg))}
+      .hero .wrap {padding-block:112px 20px}
+      h1 {font-size:clamp(2.65rem,13.9vw,4.6rem)}
+      .tagline {font-size:1rem}
+      header,footer {font-size:.8rem}
+      h2 {font-size:1.54rem}
+    }
+    @media(max-width:410px){
+      .art {right:-31%}
+      header .row {gap:.65rem}
+      footer span {font-size:.7rem}
+      #download {font-size:1rem;padding:15px 18px}
+      time,.meta {font-size:.72rem}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap row">
+      <div class="brand">
+        <svg width="35" height="32" viewBox="0 0 38 34" fill="none" aria-hidden="true">
+          <path d="M1 32 19 2l18 30H26l-4-7h4L19 13 8 32Z" fill="#ffad6d"/>
+          <path d="M11 32h12l-4-7h-4Z" fill="#60effb"/>
+        </svg>
+        Arena
+      </div>
+      <nav class="row" aria-label="Playtest">
+        <a href="#updates">Patch notes</a>
+        <a href="#play">How to play</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <svg class="art" viewBox="0 0 1440 520" width="1440" height="520" style="width:auto" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x2="0" y2="1">
+            <stop stop-color="#0e1932"/><stop offset=".38" stop-color="#2a4467"/><stop offset=".63" stop-color="#986479"/><stop offset=".74" stop-color="#f68d69"/><stop offset="1" stop-color="#0c243f"/>
+          </linearGradient>
+          <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffebaa"/><stop offset=".65" stop-color="#ff9e59"/><stop offset="1" stop-color="#ff5b40"/></linearGradient>
+          <radialGradient id="glow"><stop stop-color="#ff8043" stop-opacity=".84"/><stop offset="1" stop-color="#ff853f" stop-opacity="0"/></radialGradient>
+          <pattern id="stars" width="223" height="141" patternUnits="userSpaceOnUse">
+            <path stroke="#d8f7ff" d="M33 41h1m99-20h2m13 16h1m8 84h1M84 62h1M68 92h1M5 132h2M209 80h1"/>
+          </pattern>
+          <g id="pylon">
+            <path d="M-5 0v-71l3-7v-22h4v22l4 12V0Z" fill="#13253f"/>
+            <path d="M-2-69V-90m3 48v15" stroke="#67ecff" stroke-width="2"/>
+            <path d="M-4-103h8" stroke="#ffaf66" stroke-width="3"/>
+          </g>
+        </defs>
+        <path fill="url(#sky)" d="M0 0h1440v520H0z"/>
+        <path fill="url(#stars)" opacity=".82" d="M0 0h1440v275H0z"/>
+        <circle cx="1040" cy="245" r="324" fill="url(#glow)"/>
+        <g stroke="#ffd397" opacity=".44">
+          <circle cx="1040" cy="245" r="151" stroke-dasharray="365 11 3 12 97 15"/>
+          <path d="M1040 86V63m143 182h52m-403 0h63M688 303 1381 56" stroke-width=".65"/>
+          <path d="M806 68l5-6 5 6-5 6Zm474 66 3-3 3 3-3 3Z"/>
+        </g>
+        <circle cx="1040" cy="245" r="131" fill="url(#sun)"/>
+        <g fill="#944765" opacity=".45">
+          <path d="M692 218h309l-109 5H734Zm366 37h339v9h-203Zm-231 22h209l-58 3H827Zm30 19h426l-95 6H902Z"/>
+        </g>
+        <path fill="#734c66" d="m459 372 245-179 129 94 41-11 76 48 53-26 20 9 56-43 31 12 108-95 56 34 21-10 145 86v220H459Z"/>
+        <path fill="#ffc481" d="m1003 298 20 9 56-43 31 12 108-95-87 91-27 9-25-13-43 37-15 6Z"/>
+        <path fill="#354361" d="m554 370 80-84 38 17 143-104 88 80 16-4 130 91 129-70 45-33 36-5 32-40 57 27 92-80v355H554Z"/>
+        <path fill="#626180" d="m815 199 88 80 16-4 130 91-91-37-49-41-32-6-57-66-21 24-17 3Z"/>
+        <path fill="#1e3651" d="m419 415 198-151 31 14 65-71 92 87 54 4 99 73 82 7 128-48 129-54 143-42v286H419Z"/>
+        <path fill="#111f37" d="M486 387h247l84-51h68l25 16h53v38h143v-28h40l104-68h81v-28l109-28v282H486Z"/>
+        <use href="#pylon" transform="translate(853 337) scale(.8)"/>
+        <use href="#pylon" transform="translate(1288 294) scale(1.46)"/>
+        <use href="#pylon" transform="translate(1262 294) scale(.89)"/>
+        <g stroke="#60effb" stroke-width="2">
+          <path d="M817 337h68l25 16h51m145 11h40l47-31m-225 59h104"/>
+          <path d="M966 404h131m-252-54h43m4 0h4m4 0h4m302-23 44-30h80" opacity=".36"/>
+        </g>
+        <path fill="#0a1527" d="M305 335h317l58 38h71l64 43h83l41 38h96l87-59 32-8 68-35h68l60-24h90v192H305Z"/>
+        <path stroke="#47bace" opacity=".5" d="M1101 470l117-76h45l25-15h103m-602 65h61l69 51"/>
+        <path fill="#08111e" d="M1328 426v-63h53l59-51v208H663V415h53l126 55 52 12h255l45-27h102Z"/>
+        <g fill="#16253b">
+          <path d="m767 117 46-15-15 10 4 4-13-1-6 5 2-5Z"/>
+          <path d="m830 103 27-9-10 7 3 2-9-1-5 4 3-4Zm-89 40 23-9-7 6 2 2-9 1Z"/>
+        </g>
+      </svg>
+      <div class="wrap">
+        <div class="eyebrow">Windows playtest</div>
+        <h1 id="title">Horizon’s<br>Reach</h1>
+        <p class="tagline">A hero shooter for 1v1, 2v2 and 3v3.</p>
+        <a id="download" href="https://github.com/Colborne/Horizons-Reach-Releases/releases/download/v0.1-build.0002/HorizonsReach-v0.1-build.0002-win64.zip">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/>
+          </svg>
+          <span>Download for Windows</span>
+        </a>
+        <p class="meta" id="version" aria-live="polite">Build 0002 · 64-bit · 129 MB ZIP</p>
+      </div>
+    </section>
+    <div class="content wrap">
+      <section id="updates" aria-labelledby="notes">
+        <div class="heading row">
+          <h2 id="notes">Patch notes</h2>
+          <a id="archive" href="https://github.com/Colborne/Horizons-Reach-Releases/releases">All builds ↗</a>
+        </div>
+        <p id="status" role="status"></p>
+        <div id="history">
+          <article>
+            <div class="release row">
+              <h3><a href="https://github.com/Colborne/Horizons-Reach-Releases/releases/tag/v0.1-build.0002">Build 0002</a></h3>
+              <time datetime="2026-12-29">Dec 29, 2026</time>
+            </div>
+            <ul>
+              <li>Play 1v1, 2v2 or 3v3. The first team to win three rounds takes the match.</li>
+              <li>Try a hero in the Firing Range or fill open team slots with bots.</li>
+              <li>To join a friend, enter the address they share with you and select Join. Check that your build numbers match.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section id="play" aria-labelledby="instructions">
+        <h2 id="instructions">How to play</h2>
+        <ol>
+          <li>Extract the entire ZIP to a new folder. Run <strong>HorizonsReach.exe</strong> from that folder.</li>
+          <li>Playing solo? Choose <strong>Firing Range</strong> to try a hero. For multiplayer, check that everyone has the same build number in the main menu.</li>
+          <li>One player selects <strong>Host</strong> and shares their address privately. Everyone else enters that address and selects <strong>Join</strong>.</li>
+        </ol>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap row">
+      <span>Horizon’s Reach</span>
+      <a href="https://github.com/Colborne/Horizons-Reach-Releases">View on GitHub ↗</a>
+    </div>
+  </footer>
+  <script>
+    // The Unity publisher creates prereleases too. GitHub's "latest" endpoint skips them.
+    const archive = document.querySelector('#archive').href;
+    const download = document.querySelector('#download');
+    const feed = 'https://api.github.com/repos/Colborne/Horizons-Reach-Releases/releases?per_page=100';
+    const dateFormat = new Intl.DateTimeFormat('en-US', {month:'short', day:'numeric', year:'numeric', timeZone:'UTC'});
+
+    function getBuild(release) {
+      const tag = release.tag_name;
+      const match = /^v[0-9A-Za-z._-]+-build\.(\d+)$/.exec(tag);
+      if (!match || release.draft || !release.published_at) return;
+      const zip = 'HorizonsReach-' + tag + '-win64.zip';
+      const asset = release.assets.find(a => a.name === zip && a.state === 'uploaded' && a.size > 0);
+      if (!asset) return;
+      const body = (release.body || '').split(/^---\s*$|^Download \*\*HorizonsReach-|^## What's Changed|^\*\*Full Changelog\*\*/m)[0];
+      return {
+        label: 'Build ' + match[1],
+        date: new Date(release.published_at),
+        tagUrl: archive + '/tag/' + tag,
+        href: archive + '/download/' + tag + '/' + zip,
+        mb: Math.ceil(asset.size / 1000000),
+        notes: body.split(/\r?\n/).map(line => line.trim().replace(/^[-*+]\s+/, '')).filter(Boolean)
+      };
+    }
+
+    function entry(build) {
+      const el = document.createElement('article');
+      const header = document.createElement('div');
+      header.className = 'release row';
+      const heading = document.createElement('h3');
+      const link = document.createElement('a');
+      link.href = build.tagUrl;
+      link.textContent = build.label;
+      heading.append(link);
+      const time = document.createElement('time');
+      time.dateTime = build.date.toISOString();
+      time.textContent = dateFormat.format(build.date);
+      header.append(heading, time);
+      el.append(header);
+      const items = document.createElement('ul');
+      for (const note of build.notes) {
+        const item = document.createElement('li');
+        item.textContent = note;
+        items.append(item);
+      }
+      if (items.childElementCount) el.append(items);
+      return el;
+    }
+
+    async function update() {
+      const response = await fetch(feed, {credentials:'omit', cache:'no-cache'});
+      if (!response.ok) throw Error('Release feed unavailable');
+      const builds = (await response.json()).map(getBuild).filter(Boolean).sort((a,b) => b.date - a.date);
+      if (!builds.length) throw Error('No published Windows builds');
+      const current = builds[0];
+      document.querySelector('#history').replaceChildren(...builds.map(entry));
+      download.href = current.href;
+      document.querySelector('#version').textContent = current.label + ' · 64-bit · ' + current.mb + ' MB ZIP';
+    }
+
+    // While checking for updates, send early clicks to the live list of builds.
+    download.href = archive;
+    document.querySelector('#version').textContent = 'Checking for the latest build…';
+    update().catch(() => {
+      download.href = archive;
+      download.querySelector('span').textContent = 'Find the latest Windows build';
+      document.querySelector('#version').textContent = 'Windows 64-bit · ZIP';
+      document.querySelector('#status').textContent = 'Couldn’t refresh the notes. Check All builds for the latest release.';
+    });
+  </script>
+</body>
+</html>
